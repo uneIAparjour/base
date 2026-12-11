@@ -38,10 +38,10 @@ actualités et fact-checking · application · archives · automatisation · ban
 
 ## Chiffres clés
 
-- **1391 outils** recensés (au 10/12/2026)
+- **1392 outils** recensés (au 11/12/2026)
 - **33 catégories**
 - **1 article par jour** depuis le 16 février 2023
-- Plage : 16/02/2023 → 10/12/2026
+- Plage : 16/02/2023 → 11/12/2026
 
 ## Aussi disponible sur
 
