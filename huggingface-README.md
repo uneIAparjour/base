@@ -48,9 +48,9 @@ Chaque jour, un nouvel outil d'IA générative gratuit ou freemium est testé, d
 
 ## Contenu
 
-- **1413 outils** (au 01/01/2027)
+- **1414 outils** (au 02/01/2027)
 - **33 catégories** : chatbot, images, texte, vidéo, musique, éducation, open source…
-- **Période** : 16 février 2023 → 01/01/2027
+- **Période** : 16 février 2023 → 02/01/2027
 - **Langue** : français
 
 ## Champs
@@ -88,4 +88,4 @@ Newsletter : [Substack](https://uneiaparjour.substack.com/)
 
 Licence : [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-> Base de données du site uneIAparjour.fr au 01/01/2027, Bertrand Formet, licence CC BY 4.0.
+> Base de données du site uneIAparjour.fr au 02/01/2027, Bertrand Formet, licence CC BY 4.0.
